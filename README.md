@@ -2,7 +2,9 @@
 
 - **Ver o site:** abra `audionova-morumbi.html` no navegador (arquivo único, funciona sem internet).
 - **Editar:** `npm install` e `npm run dev`.
-- **Publicar:** `npm run build` e envie a pasta `dist/` para a hospedagem.
+- **Publicar no GitHub Pages:** em Settings > Pages, escolha Source: GitHub Actions. Depois, em Actions >
+  Publicar site, clique em Run workflow. Daí em diante, cada envio para a `main` atualiza o site.
+- **Publicar em outra hospedagem:** `npm run build` e envie a pasta `dist/`.
 - **Gerar o arquivo único de novo:** `npm run arquivo-unico`.
 
 ## Onde mudar as coisas
